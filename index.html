@@ -1,0 +1,146 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NSHS</title>
+    <link rel="icon" type="image/png" href="yellow.png" />
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            background-image: url("inside.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            font-family: 'Arial', sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f3f3; 
+            color: #ffffff; 
+        }
+        h1 {
+            color: #FFDBB6;
+            text-align: center;
+            border-bottom: 2px solid #FFF2EF;
+            padding-bottom: 10px;
+        }
+        select, button {
+            padding: 10px;
+            margin: 10px 0;
+            width: 100%;
+            border: 1px solid #ffffff;
+            border-radius: 4px;
+            background-color: white;
+            color: #000000;
+        }
+        button {
+            background-color: #FFDBB6;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #5d688ae6; /* Darker maroon */
+        }
+
+        /* Floating centered info box */
+        #club-info {
+            background-color: #eae7e4; /* translucent light maroon */
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+            color: #130d0d;
+            white-space: pre-wrap; /* keep line breaks */
+            min-height: 100px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Navigation bar */
+        .nav-bar {
+            background-color: #5d688ae6;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px 0;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        .nav-bar a {
+            color: #5d688ae6;
+            font-weight: bold;
+            text-decoration: none;
+            background-color: white;
+            padding: 8px 20px;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+        .nav-bar a:hover {
+            background-color: #f0d6d6;
+        }
+
+        /* Footer */
+        .bottom-bar {
+            background-color: rgba(93, 104, 138, 0.9);
+            color: #ffffff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            border-radius: 0 0 8px 8px;
+        }
+
+        .top-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+        }
+
+        .bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100vw;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Navigation bar -->
+    <nav class="nav-bar">
+        <a href="#">Home</a>
+        <a href="#">Clubs</a>
+        <a href="#">About</a>
+    </nav>
+
+    <h1>Club Information</h1>
+
+    <select id="club-select">
+        <option value="Basketball">Basketball</option>
+        <option value="Band Geeks">Band Geeks</option>
+        <option value="Mathletes">Mathletes</option>
+        <option value="Volleyball">Volleyball</option>
+        <option value="Cheerleaders">Cheerleaders</option>
+        <option value="Wrestling">Wrestling</option>
+    </select>
+
+    <button id="show-info" py-click="show_club_info">Club Information</button>
+
+    <pre id="club-info"></pre>
+
+    <div class="bottom-bar">
+        <p>© 2025 North Shore High School | All Rights Reserved</p>
+    </div>
+
+    <script type="py" src="main.py"></script>
+
+</body>
+</html>
